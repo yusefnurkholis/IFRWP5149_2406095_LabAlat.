@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="urH-DRDXV8aBs82EvtUt" name="Skenario Use Case LAB-UC01 Lihat Ketersediaan Peralatan ">
-        <mxGraphModel dx="1136" dy="601" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="891" dy="608" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -157,7 +157,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="FboSqcwx8ByXDul-jwIs" name="Skenario Use Case LAB-UC04 Periksa Ketersediaan ">
-        <mxGraphModel dx="1215" dy="643" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="958" dy="654" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="O-wxlq8lDOWL4od-J0NM-0"/>
                 <mxCell id="O-wxlq8lDOWL4od-J0NM-1" parent="O-wxlq8lDOWL4od-J0NM-0"/>
@@ -340,7 +340,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="HduIkO2ivl14T5ec-KBb" name="Skenario Use Case LAB-UC05 Cetak Bukti Pengajuan ">
-        <mxGraphModel dx="1232" dy="652" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="968" dy="661" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="Y_02_8tkYrjInN084sR6-0"/>
                 <mxCell id="Y_02_8tkYrjInN084sR6-1" parent="Y_02_8tkYrjInN084sR6-0"/>
@@ -523,7 +523,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="0oCHb3Sd6Q8fO21VwPWM" name="Skenario Use Case LAB-UC02 Kelola Data Peralatan ">
-        <mxGraphModel dx="1591" dy="842" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1238" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="dyTS8HPtz04o-yl1h9Ug-0"/>
                 <mxCell id="dyTS8HPtz04o-yl1h9Ug-1" parent="dyTS8HPtz04o-yl1h9Ug-0"/>
@@ -758,7 +758,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="7rCcJ7jbx9EKbGe2R2J-" name="Skenario Use Case LAB-UC08 Tambah Data Peralatan">
-        <mxGraphModel dx="1411" dy="747" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1114" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="fAKKAY7YttovkgZw2oYi-0"/>
                 <mxCell id="fAKKAY7YttovkgZw2oYi-1" parent="fAKKAY7YttovkgZw2oYi-0"/>
