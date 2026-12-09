@@ -3,8 +3,8 @@ NIM : 2406095
 kelas : c
 kakas : DRAW.IO
 
-pertemuan 8 CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE 
-MODEL DESAIN 
+pertemuan 9 COMPONENT DIAGRAM: DARI CLASS DAN PACKAGE KE 
+KOMPONEN PERANGKAT LUNAK  
 
 1. Menentukan class, atribut, method, dan visibility dari kebutuhan dan tabel 
 skenario (Pertemuan 3-5) serta sequence diagram Pertemuan 7, dengan 
